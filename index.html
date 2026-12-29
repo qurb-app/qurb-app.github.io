@@ -1,28 +1,158 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>قُرب — تعرّف على الناس يلي حواليك</title><style>
-:root{color-scheme:dark}
-body{margin:0;background:#120F1E;color:#F6F1EC;font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.75}
-main{max-width:760px;margin:0 auto;padding:48px 22px 80px}
-h1{font-family:Alexandria,Tahoma,sans-serif;font-size:34px;margin:0 0 6px}
-h2{font-family:Alexandria,Tahoma,sans-serif;font-size:20px;margin:32px 0 8px;color:#FF8A8E}
-p{margin:6px 0;color:#D8D2EA}
-a{color:#FF8A8E}
-.top{display:flex;align-items:center;gap:12px;margin-bottom:28px}
-.muted{color:#A79FBF;font-size:14px}
-nav{display:flex;gap:16px;margin-top:40px;font-size:14px}
-hr{border:0;border-top:1px solid #2C2545;margin:48px 0}
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>قُرب – تطبيق تعارف ودردشة مع الناس القريبين منك | الإمارات</title>
+<meta name="description" content="قُرب تطبيق تعارف ودردشة مجاني للبالغين (+18) في الإمارات: شوف الناس القريبين منك في دبي والشارقة وأبوظبي وعجمان، واحكي معهم بالنص والصور والصوت. حمّل تطبيق قُرب لأندرويد.">
+<link rel="canonical" href="https://qurb-app.github.io/">
+<link rel="alternate" hreflang="ar" href="https://qurb-app.github.io/">
+<link rel="alternate" hreflang="en" href="https://qurb-app.github.io/en.html">
+<link rel="alternate" hreflang="x-default" href="https://qurb-app.github.io/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="theme-color" content="#120F1E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="قُرب">
+<meta property="og:locale" content="ar_AE">
+<meta property="og:title" content="قُرب – تعرّف على الناس القريبين منك">
+<meta property="og:description" content="تطبيق تعارف ودردشة للبالغين في الإمارات. شوف مين قريب منك واحكي معه بالنص والصور والصوت.">
+<meta property="og:url" content="https://qurb-app.github.io/">
+<meta property="og:image" content="https://qurb-app.github.io/img/og.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="قُرب – تعرّف على الناس القريبين منك">
+<meta name="twitter:description" content="تطبيق تعارف ودردشة للبالغين في الإمارات.">
+<meta name="twitter:image" content="https://qurb-app.github.io/img/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"MobileApplication","name":"قُرب","alternateName":["Qurb","قرب","تطبيق قرب"],"operatingSystem":"Android 7.0+","applicationCategory":"SocialNetworkingApplication","applicationSubCategory":"Dating","contentRating":"18+","inLanguage":["ar","en"],"description":"تطبيق تعارف ودردشة للبالغين يعرض الناس القريبين منك حسب المسافة، مع دردشة بالنص والصور والصوت.","image":"https://qurb-app.github.io/img/icon-512.png","screenshot":["https://qurb-app.github.io/img/shot1.jpg","https://qurb-app.github.io/img/shot2.jpg","https://qurb-app.github.io/img/shot3.jpg","https://qurb-app.github.io/img/shot4.jpg"],"downloadUrl":"https://apkpure.com/p/app.qurb.qurb","installUrl":"https://apkpure.com/p/app.qurb.qurb","softwareVersion":"1.0.0","offers":{"@type":"Offer","price":"0","priceCurrency":"AED"},"publisher":{"@type":"Organization","name":"AYAL67"},"url":"https://qurb-app.github.io/"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"هل تطبيق قُرب مجاني؟","acceptedAnswer":{"@type":"Answer","text":"نعم، قُرب مجاني بالكامل حالياً."}},
+{"@type":"Question","name":"هل يظهر موقعي الدقيق للآخرين؟","acceptedAnswer":{"@type":"Answer","text":"لا. يظهر للآخرين بُعد تقريبي فقط مثل 800 م أو 2 كم، وموقعك الدقيق لا يُعرض لأحد."}},
+{"@type":"Question","name":"كيف أحمّل تطبيق قُرب؟","acceptedAnswer":{"@type":"Answer","text":"التطبيق متوفر لأندرويد على متجر APKPure: apkpure.com/p/app.qurb.qurb"}},
+{"@type":"Question","name":"لمن تطبيق قُرب؟","acceptedAnswer":{"@type":"Answer","text":"للبالغين من عمر 18 سنة وما فوق فقط."}},
+{"@type":"Question","name":"في أي مدن يعمل قُرب؟","acceptedAnswer":{"@type":"Answer","text":"يعمل في كل مكان، ويعرض الناس القريبين منك أينما كنت، مثل دبي والشارقة وأبوظبي وعجمان ورأس الخيمة والعين."}},
+{"@type":"Question","name":"كيف أتواصل مع فريق قُرب؟","acceptedAnswer":{"@type":"Answer","text":"من داخل التطبيق فقط، عن طريق حساب «دعم قُرب» في الإعدادات."}}
+]}
+]}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#120F1E;--card:#1C1830;--line:#2C2545;--txt:#F6F1EC;--mute:#A79FBF;--coral:#FF5D63;--pink:#FF8A8E;--violet:#8F7CFF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.75}
+a{color:var(--pink)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--txt);font:800 26px Alexandria,Tahoma,sans-serif}
+.lang{font-size:14px;color:var(--mute);text-decoration:none;border:1px solid var(--line);padding:6px 14px;border-radius:99px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:36px 0 56px}
+h1{font:800 clamp(32px,5vw,52px)/1.2 Alexandria,Tahoma,sans-serif;margin:0 0 16px}
+.lead{font-size:19px;color:#D8D2EA;margin:0 0 26px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--coral);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px 26px;border-radius:16px}
+.note{color:var(--mute);font-size:14px;margin-top:12px}
+.phones{display:flex;gap:14px;justify-content:center}
+.phones img{width:46%;max-width:210px;border-radius:26px;border:1px solid var(--line)}
+.phones img:nth-child(2){margin-top:44px}
+h2{font:800 28px Alexandria,Tahoma,sans-serif;margin:0 0 18px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.shots img{width:100%;border-radius:20px;border:1px solid var(--line)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+.steps li::before{content:counter(s);display:inline-flex;width:28px;height:28px;align-items:center;justify-content:center;background:var(--violet);color:var(--bg);border-radius:50%;font-weight:800;margin-left:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{color:#D8D2EA;margin:8px 0 0}
+.cities{display:flex;flex-wrap:wrap;gap:10px}
+.cities span{border:1px solid var(--line);border-radius:99px;padding:6px 16px;color:#D8D2EA}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--mute);font-size:14px;display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.shots{grid-template-columns:repeat(2,1fr)}}
 </style>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap"></head><body><main>
-<div class="top"><svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3C18.7 3 8 13.4 8 26.6 8 43.5 32 61 32 61S56 43.5 56 26.6C56 13.4 45.3 3 32 3Z" fill="#FF5D63"/><circle cx="26.5" cy="26" r="8.5" fill="#120F1E"/><circle cx="37.5" cy="26" r="8.5" fill="none" stroke="#120F1E" stroke-width="3.6"/></svg><strong style="font-family:Alexandria,sans-serif;font-size:28px">قُرب</strong></div>
-<h1>تعرّف على الناس يلي حواليك</h1>
-<p>قُرب تطبيق للبالغين (١٨ سنة وفوق) بيخليك تشوف مين قريب منك بالمسافة، تحكي معو بالنص والصور والصوت، وتخلّي المسافة تصغر.</p>
-<h2>شو فيه</h2>
-<p>• الناس القريبين منك بمسافة تقريبية — موقعك الدقيق ما حدا بيشوفو.</p>
-<p>• رادار، بحث بالاسم، إعجاب وتطابق.</p>
-<p>• توثيق الحساب بسيلفي، حظر وإبلاغ بكل محادثة.</p>
-<p>• عربي وإنكليزي.</p>
-<h2>التواصل</h2>
-<p>التواصل معنا بيكون من جوا التطبيق بس، عن طريق حساب «دعم قُرب» من الإعدادات.</p>
-<hr><div dir="ltr" style="text-align:left"><h1 style="font-size:26px">Meet the people around you</h1>
-<p>Qurb is an 18+ app to see who is near you by distance and chat with text, photos and voice. Contact us only from inside the app through the “Qurb Support” account in Settings.</p></div>
-<nav><a href="/">الرئيسية</a><a href="/privacy.html">سياسة الخصوصية</a><a href="/terms.html">شروط الاستخدام</a></nav>
-</main></body></html>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="/"><img src="/img/icon-512.png" width="40" height="40" alt="شعار تطبيق قُرب">قُرب</a>
+  <a class="lang" href="/en.html" hreflang="en">English</a>
+</header>
+
+<main>
+<div class="hero">
+  <div>
+    <h1>قُرب: تطبيق تعارف ودردشة مع الناس القريبين منك</h1>
+    <p class="lead">شوف مين قريب منك بالمسافة، تعرّف عليه، واحكي معه بالنص والصور والرسائل الصوتية. تطبيق مجاني للبالغين في الإمارات، بالعربي والإنكليزي.</p>
+    <a class="btn" href="https://apkpure.com/p/app.qurb.qurb" rel="noopener">⬇ حمّل قُرب لأندرويد</a>
+    <p class="note">مجاني · أندرويد 7.0 وأحدث · للبالغين +18 فقط</p>
+  </div>
+  <div class="phones">
+    <img src="/img/shot2.jpg" width="422" height="844" alt="شاشة الناس القريبين منك في تطبيق قُرب">
+    <img src="/img/shot3.jpg" width="422" height="844" alt="شاشة الدردشة بالنص والصور والصوت في تطبيق قُرب">
+  </div>
+</div>
+
+<section>
+  <h2>ليش قُرب؟</h2>
+  <div class="grid">
+    <div class="card"><h3>📍 ناس قريبين منك</h3><p>قائمة ورادار بيبيّنوا مين حواليك حسب المسافة، مع فلاتر للعمر والمسافة.</p></div>
+    <div class="card"><h3>💬 دردشة كاملة</h3><p>رسائل نصية وصور ورسائل صوتية، مع اقتراحات تبدأ فيها الحديث.</p></div>
+    <div class="card"><h3>🔒 خصوصيتك أولاً</h3><p>المسافة دايماً تقريبية، وفي وضع التخفّي وإخفاء آخر ظهور ومنع لقطات الشاشة.</p></div>
+    <div class="card"><h3>✅ حسابات موثّقة</h3><p>توثيق الحساب بصورة سيلفي، فبتعرف إنك عم تحكي مع شخص حقيقي.</p></div>
+    <div class="card"><h3>🛡️ أمان بكل محادثة</h3><p>زر حظر وزر إبلاغ بكل محادثة، وفريق دعم بيتابع البلاغات.</p></div>
+    <div class="card"><h3>🌐 عربي وإنكليزي</h3><p>غيّر اللغة بكبسة، وسجّل دخولك بحساب Google بثواني.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>صور من التطبيق</h2>
+  <div class="shots">
+    <img src="/img/shot1.jpg" width="422" height="844" loading="lazy" alt="تسجيل الدخول في تطبيق التعارف قُرب">
+    <img src="/img/shot2.jpg" width="422" height="844" loading="lazy" alt="قائمة الأشخاص القريبين في تطبيق قُرب">
+    <img src="/img/shot3.jpg" width="422" height="844" loading="lazy" alt="محادثة في تطبيق قُرب">
+    <img src="/img/shot4.jpg" width="422" height="844" loading="lazy" alt="الملف الشخصي في تطبيق قُرب">
+  </div>
+</section>
+
+<section>
+  <h2>كيف تبدأ؟</h2>
+  <ol class="steps">
+    <li>حمّل قُرب من <a href="https://apkpure.com/p/app.qurb.qurb" rel="noopener">صفحته على APKPure</a> وثبّته على جوالك.</li>
+    <li>سجّل دخولك بحساب Google، وعبّي ملفك: الاسم، الصور، الهوايات وشو عم تدوّر عليه.</li>
+    <li>اسمح للتطبيق يعرف موقعك التقريبي، وشوف الناس القريبين منك.</li>
+    <li>ابعت رسالة وابدأ تتعرّف.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>تطبيق تعارف في كل الإمارات</h2>
+  <p style="color:#D8D2EA">قُرب بيشتغل وين ما كنت، وبيعرضلك الناس القريبين منك بالمسافة:</p>
+  <div class="cities"><span>دبي</span><span>الشارقة</span><span>أبوظبي</span><span>عجمان</span><span>رأس الخيمة</span><span>أم القيوين</span><span>الفجيرة</span><span>العين</span></div>
+</section>
+
+<section>
+  <h2>أسئلة شائعة</h2>
+  <details><summary>هل تطبيق قُرب مجاني؟</summary><p>إي، قُرب مجاني بالكامل حالياً.</p></details>
+  <details><summary>هل بيبيّن موقعي الدقيق للناس؟</summary><p>لا. الناس بيشوفوا بُعد تقريبي بس (مثلاً ٨٠٠ م أو ٢ كم)، وموقعك الدقيق ما بيوصل لحدا.</p></details>
+  <details><summary>كيف بحمّل التطبيق؟</summary><p>قُرب متوفر لأندرويد على <a href="https://apkpure.com/p/app.qurb.qurb" rel="noopener">APKPure</a>.</p></details>
+  <details><summary>لمين التطبيق؟</summary><p>للبالغين من عمر ١٨ سنة وفوق بس.</p></details>
+  <details><summary>بأي مدن بيشتغل؟</summary><p>بكل مكان. بيعرضلك الناس القريبين منك وين ما كنت، بدبي والشارقة وأبوظبي وعجمان ورأس الخيمة والعين وغيرها.</p></details>
+  <details><summary>كيف بتواصل معكن؟</summary><p>من جوّا التطبيق بس، عن طريق حساب «دعم قُرب» بالإعدادات.</p></details>
+</section>
+</main>
+
+<footer>
+  <span>© 2026 قُرب</span>
+  <a href="/privacy.html">سياسة الخصوصية</a>
+  <a href="/terms.html">الشروط</a>
+  <a href="/en.html" hreflang="en">English</a>
+</footer>
+</div>
+</body>
+</html>
