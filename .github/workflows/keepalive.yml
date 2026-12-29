@@ -1,0 +1,16 @@
+name: keep-server-awake
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Qurb server so it does not pause
+        run: |
+          curl -sS -m 60 -X POST https://jippnjqjmtdknazdscwq.supabase.co/functions/v1/push \
+            -H "Content-Type: application/json" \
+            -d '{"record":{"id":"00000000-0000-0000-0000-000000000000"}}'
